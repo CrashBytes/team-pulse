@@ -16,6 +16,7 @@
     "lucide-react": "^1.49.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
+    "react-is": "^19.3.1",
     "react-router-dom": "^7.18.4",
     "recharts": "^3.10.1",
     "zustand": "^5.0.15"
@@ -27,7 +28,8 @@
     "react-router": ">=8.3.0",
     "nanoid": "^3.3.17",
     "browserslist": ">=4.28.7",
-    "follow-redirects": "^1.16.1"
+    "follow-redirects": "^1.16.1",
+    "typescript": "$typescript"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
