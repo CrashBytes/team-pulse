@@ -10,7 +10,7 @@
     "test:health": "jest health.test.js"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.21.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.5",
     "express": "^5.2.1",
@@ -32,7 +32,9 @@
     "brace-expansion@^2": "^2.1.2",
     "brace-expansion@^1": "^1.1.16",
     "@fastify/busboy": "^3.2.1",
-    "follow-redirects": "^1.16.1"
+    "follow-redirects": "^1.16.2",
+    "cross-spawn": "^7.1.1",
+    "websocket-driver": "^0.8.3"
   },
   "jest": {
     "testEnvironment": "node",
